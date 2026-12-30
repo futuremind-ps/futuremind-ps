@@ -20,6 +20,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 📜 **[Bayan](https://github.com/futuremind-ps/bayan)** — the Arabic-first document intelligence engine. Ask your documents in Arabic, get answers with citations.
 - 🚚 **[Wasl](https://github.com/futuremind-ps/wasl)** — the Arabic-first delivery dispatch system for small couriers and shops.
 - 🤲 **[Awn](https://github.com/futuremind-ps/awn)** — the Arabic-first humanitarian aid distribution system.
+- 🎓 **[Manhaj](https://github.com/futuremind-ps/manhaj)** — the Arabic-first school operating system.
 
 ## Work with us
 
