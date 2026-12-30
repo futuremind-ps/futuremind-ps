@@ -21,6 +21,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 🚚 **[Wasl](https://github.com/futuremind-ps/wasl)** — the Arabic-first delivery dispatch system for small couriers and shops.
 - 🤲 **[Awn](https://github.com/futuremind-ps/awn)** — the Arabic-first humanitarian aid distribution system.
 - 🎓 **[Manhaj](https://github.com/futuremind-ps/manhaj)** — the Arabic-first school operating system.
+- 💰 **[Jam3iya](https://github.com/futuremind-ps/jam3iya)** — the Arabic-first rotating savings circle manager.
 
 ## Work with us
 
