@@ -1,16 +1,25 @@
-## Hi there 👋
+# FutureMind Technologies
 
-<!--
-**futuremind-ps/futuremind-ps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Building intelligent digital solutions with AI, web and mobile technologies. Open source from Palestine.**
 
-Here are some ideas to get you started:
+FutureMind builds Arabic-first digital products: AI assistants and automation, Laravel and React web platforms, and mobile applications designed for real users in Arabic and English.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What we build
+
+- **Arabic-first AI** — assistants, chatbots, intelligent automation and data analysis
+- **Web platforms** — Laravel and React applications, dashboards, ERP/CRM and e-commerce systems
+- **Mobile apps** — Android, iOS and cross-platform products
+- **RTL done right** — interfaces that treat Arabic as a first-class language, not an afterthought
+
+## Open source
+
+We are starting to publish the tools we wish existed for Arabic-speaking developers: practical, tested, documented libraries for AI and RTL product development. Star the account to follow the first releases.
+
+## Work with us
+
+- Website: [futuremind.ps](https://futuremind.ps)
+- GitHub: [@futuremind-ps](https://github.com/futuremind-ps)
+
+---
+
+*نبني حلولًا رقمية ذكية بالذكاء الاصطناعي وتقنيات الويب والموبايل — برمجيات مفتوحة المصدر من فلسطين.*
