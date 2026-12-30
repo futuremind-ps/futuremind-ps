@@ -15,6 +15,8 @@ FutureMind builds Arabic-first digital products: AI assistants and automation, L
 
 We are starting to publish the tools we wish existed for Arabic-speaking developers: practical, tested, documented libraries for AI and RTL product development. Star the account to follow the first releases.
 
+- 📒 **[DaftarOS](https://github.com/futuremind-ps/daftaros)** — the Arabic-first operating system for small merchants. Talk to your ledger in your dialect.
+
 ## Work with us
 
 - Website: [futuremind.ps](https://futuremind.ps)
