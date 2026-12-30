@@ -18,6 +18,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 📒 **[DaftarOS](https://github.com/futuremind-ps/daftaros)** — the Arabic-first operating system for small merchants. Talk to your ledger in your dialect.
 - 🎟️ **[Dawrak](https://github.com/futuremind-ps/dawrak)** — the Arabic-first smart queue & appointment system. No more waiting rooms.
 - 📜 **[Bayan](https://github.com/futuremind-ps/bayan)** — the Arabic-first document intelligence engine. Ask your documents in Arabic, get answers with citations.
+- 🚚 **[Wasl](https://github.com/futuremind-ps/wasl)** — the Arabic-first delivery dispatch system for small couriers and shops.
 
 ## Work with us
 
