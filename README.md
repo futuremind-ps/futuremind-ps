@@ -22,6 +22,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 🤲 **[Awn](https://github.com/futuremind-ps/awn)** — the Arabic-first humanitarian aid distribution system.
 - 🎓 **[Manhaj](https://github.com/futuremind-ps/manhaj)** — the Arabic-first school operating system.
 - 💰 **[Jam3iya](https://github.com/futuremind-ps/jam3iya)** — the Arabic-first rotating savings circle manager.
+- 🏠 **[Sakan](https://github.com/futuremind-ps/sakan)** — the Arabic-first rental property manager.
 
 ## Work with us
 
