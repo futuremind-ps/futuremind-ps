@@ -38,6 +38,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 🧒 **[Hadana](https://github.com/futuremind-ps/hadana)** — the Arabic-first kindergarten manager.
 - 🐾 **[Baytara](https://github.com/futuremind-ps/baytara)** — the Arabic-first veterinary clinic system.
 - 🅿️ **[Mawqif](https://github.com/futuremind-ps/mawqif)** — the Arabic-first parking management system.
+- 💊 **[Saydaliya](https://github.com/futuremind-ps/saydaliya)** — the Arabic-first pharmacy system.
 
 ## Work with us
 
