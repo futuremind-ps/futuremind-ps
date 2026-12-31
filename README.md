@@ -24,6 +24,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 💰 **[Jam3iya](https://github.com/futuremind-ps/jam3iya)** — the Arabic-first rotating savings circle manager.
 - 🏠 **[Sakan](https://github.com/futuremind-ps/sakan)** — the Arabic-first rental property manager.
 - 🩺 **[Shifa](https://github.com/futuremind-ps/shifa)** — the Arabic-first clinic record system.
+- 🔧 **[Harfi](https://github.com/futuremind-ps/harfi)** — the Arabic-first workshop job-order system.
 
 ## Work with us
 
