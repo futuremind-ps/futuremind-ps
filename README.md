@@ -30,6 +30,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - ⚖️ **[Qanun](https://github.com/futuremind-ps/qanun)** — the Arabic-first law office manager.
 - ✈️ **[Safar](https://github.com/futuremind-ps/safar)** — the Arabic-first travel agency manager.
 - 📚 **[Maktaba](https://github.com/futuremind-ps/maktaba)** — the Arabic-first library system.
+- 🤲 **[Waqf](https://github.com/futuremind-ps/waqf)** — the Arabic-first community fund transparency system.
 
 ## Work with us
 
