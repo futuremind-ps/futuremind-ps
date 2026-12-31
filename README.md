@@ -31,6 +31,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - ✈️ **[Safar](https://github.com/futuremind-ps/safar)** — the Arabic-first travel agency manager.
 - 📚 **[Maktaba](https://github.com/futuremind-ps/maktaba)** — the Arabic-first library system.
 - 🤲 **[Waqf](https://github.com/futuremind-ps/waqf)** — the Arabic-first community fund transparency system.
+- 🛍️ **[Matjar](https://github.com/futuremind-ps/matjar)** — the Arabic-first cash-on-delivery storefront.
 
 ## Work with us
 
