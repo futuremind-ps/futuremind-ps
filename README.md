@@ -26,6 +26,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 🩺 **[Shifa](https://github.com/futuremind-ps/shifa)** — the Arabic-first clinic record system.
 - 🔧 **[Harfi](https://github.com/futuremind-ps/harfi)** — the Arabic-first workshop job-order system.
 - 🍽️ **[Sufra](https://github.com/futuremind-ps/sufra)** — the Arabic-first restaurant operating system.
+- 🌾 **[Mawsim](https://github.com/futuremind-ps/mawsim)** — the Arabic-first farm and season manager.
 
 ## Work with us
 
