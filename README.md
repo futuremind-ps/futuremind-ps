@@ -41,6 +41,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 💊 **[Saydaliya](https://github.com/futuremind-ps/saydaliya)** — the Arabic-first pharmacy system.
 - 🏨 **[Funduq](https://github.com/futuremind-ps/funduq)** — the Arabic-first hotel PMS.
 - 🏗️ **[Binaa](https://github.com/futuremind-ps/binaa)** — the Arabic-first construction project manager.
+- 💼 **[Tawzif](https://github.com/futuremind-ps/tawzif)** — the Arabic-first recruitment ATS.
 
 ## Work with us
 
