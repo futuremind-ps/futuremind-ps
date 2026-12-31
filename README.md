@@ -27,6 +27,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 🔧 **[Harfi](https://github.com/futuremind-ps/harfi)** — the Arabic-first workshop job-order system.
 - 🍽️ **[Sufra](https://github.com/futuremind-ps/sufra)** — the Arabic-first restaurant operating system.
 - 🌾 **[Mawsim](https://github.com/futuremind-ps/mawsim)** — the Arabic-first farm and season manager.
+- ⚖️ **[Qanun](https://github.com/futuremind-ps/qanun)** — the Arabic-first law office manager.
 
 ## Work with us
 
