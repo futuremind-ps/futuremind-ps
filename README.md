@@ -37,6 +37,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 💍 **[Afrah](https://github.com/futuremind-ps/afrah)** — the Arabic-first wedding and event venue manager.
 - 🧒 **[Hadana](https://github.com/futuremind-ps/hadana)** — the Arabic-first kindergarten manager.
 - 🐾 **[Baytara](https://github.com/futuremind-ps/baytara)** — the Arabic-first veterinary clinic system.
+- 🅿️ **[Mawqif](https://github.com/futuremind-ps/mawqif)** — the Arabic-first parking management system.
 
 ## Work with us
 
