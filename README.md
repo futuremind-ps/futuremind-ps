@@ -40,6 +40,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 🅿️ **[Mawqif](https://github.com/futuremind-ps/mawqif)** — the Arabic-first parking management system.
 - 💊 **[Saydaliya](https://github.com/futuremind-ps/saydaliya)** — the Arabic-first pharmacy system.
 - 🏨 **[Funduq](https://github.com/futuremind-ps/funduq)** — the Arabic-first hotel PMS.
+- 🏗️ **[Binaa](https://github.com/futuremind-ps/binaa)** — the Arabic-first construction project manager.
 
 ## Work with us
 
