@@ -35,6 +35,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 📰 **[Nashra](https://github.com/futuremind-ps/nashra)** — the Arabic-first newsletter platform.
 - 🏋️ **[Nadi](https://github.com/futuremind-ps/nadi)** — the Arabic-first gym and club manager.
 - 💍 **[Afrah](https://github.com/futuremind-ps/afrah)** — the Arabic-first wedding and event venue manager.
+- 🧒 **[Hadana](https://github.com/futuremind-ps/hadana)** — the Arabic-first kindergarten manager.
 
 ## Work with us
 
