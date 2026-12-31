@@ -39,6 +39,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 🐾 **[Baytara](https://github.com/futuremind-ps/baytara)** — the Arabic-first veterinary clinic system.
 - 🅿️ **[Mawqif](https://github.com/futuremind-ps/mawqif)** — the Arabic-first parking management system.
 - 💊 **[Saydaliya](https://github.com/futuremind-ps/saydaliya)** — the Arabic-first pharmacy system.
+- 🏨 **[Funduq](https://github.com/futuremind-ps/funduq)** — the Arabic-first hotel PMS.
 
 ## Work with us
 
