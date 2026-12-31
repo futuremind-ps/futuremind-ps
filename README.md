@@ -33,6 +33,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 🤲 **[Waqf](https://github.com/futuremind-ps/waqf)** — the Arabic-first community fund transparency system.
 - 🛍️ **[Matjar](https://github.com/futuremind-ps/matjar)** — the Arabic-first cash-on-delivery storefront.
 - 📰 **[Nashra](https://github.com/futuremind-ps/nashra)** — the Arabic-first newsletter platform.
+- 🏋️ **[Nadi](https://github.com/futuremind-ps/nadi)** — the Arabic-first gym and club manager.
 
 ## Work with us
 
