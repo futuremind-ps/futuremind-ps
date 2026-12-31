@@ -28,6 +28,7 @@ We are starting to publish the tools we wish existed for Arabic-speaking develop
 - 🍽️ **[Sufra](https://github.com/futuremind-ps/sufra)** — the Arabic-first restaurant operating system.
 - 🌾 **[Mawsim](https://github.com/futuremind-ps/mawsim)** — the Arabic-first farm and season manager.
 - ⚖️ **[Qanun](https://github.com/futuremind-ps/qanun)** — the Arabic-first law office manager.
+- ✈️ **[Safar](https://github.com/futuremind-ps/safar)** — the Arabic-first travel agency manager.
 
 ## Work with us
 
